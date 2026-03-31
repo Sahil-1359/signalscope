@@ -1,0 +1,1 @@
+# SignalScope Auth Module

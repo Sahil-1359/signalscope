@@ -1,0 +1,168 @@
+2026-03-29 17:34:46 [info     ] Connecting to MongoDB          uri=mongodb://localhost:27017
+2026-03-29 17:34:46 [info     ] MongoDB connected successfully db=signalscope
+====== RUNNING QUERY ======
+Query: What is the SCADA polling behavior and what cyberattacks were simulated?
+2026-03-29 17:34:46 [info     ] Processing query               query_preview='What is the SCADA polling behavior and what cyberattacks were simulated?' user_id=test_user
+2026-03-29 17:34:46 [info     ] Building context               agent=None query_preview='What is the SCADA polling behavior and what cyberattacks were simulated?'
+2026-03-29 17:34:47 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:47 [info     ] ChromaDB client initialized    path=./data/chromadb
+2026-03-29 17:34:47 [info     ] ChromaDB collection ready      count=23 name=signalscope_vectors
+2026-03-29 17:34:47 [info     ] Vector search completed        n_results=10
+2026-03-29 17:34:47 [info     ] Vector search completed        query_preview='What is the SCADA polling behavior and what cybera' results=10
+2026-03-29 17:34:47 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:47 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:47 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:47 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:47 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:48 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:49 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:49 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:49 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:49 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:49 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:49 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:49 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:49 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:49 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:49 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:49 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:49 [info     ] Tree retrieval completed       query_preview='What is the SCADA polling behavior and what cybera' results=9 roots_searched=3
+2026-03-29 17:34:49 [info     ] Context built                  chunks=10 events=5 tree_summaries=13
+2026-03-29 17:34:49 [info     ] Deduplication Applied: Initial: 12, Surviving: 12
+2026-03-29 17:34:49 [info     ] Orchestrator pipeline started  query_preview='What is the SCADA polling behavior and what cyberattacks were simulated?'
+2026-03-29 17:34:49 [info     ] Running agent                  agent=research_agent
+2026-03-29 17:34:49 [info     ] Agent executing                agent=research_agent query_preview='What is the SCADA polling behavior and what cyberattacks were simulated?'
+2026-03-29 17:34:49 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:49 [info     ] Vector search completed        n_results=10
+2026-03-29 17:34:49 [info     ] Vector search completed        query_preview='What is the SCADA polling behavior and what cybera' results=10
+2026-03-29 17:34:49 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:50 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:50 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:50 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:50 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:50 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:50 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:50 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:50 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:50 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:50 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:50 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:50 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:50 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:50 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:50 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:51 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:51 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:51 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:51 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:51 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:51 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:51 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:51 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:51 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:51 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:51 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:51 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:51 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:51 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:51 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:51 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:52 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:52 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:52 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:52 [debug    ] Ollama embedding generated     dim=768
+2026-03-29 17:34:52 [info     ] Tree retrieval completed       query_preview='What is the SCADA polling behavior and what cybera' results=9 roots_searched=3
+2026-03-29 17:34:52 [info     ] Agent completed                agent=research_agent confidence=1.0 duration_ms=2364.17 status=success
+2026-03-29 17:34:52 [info     ] Running agent                  agent=analysis_agent
+2026-03-29 17:34:52 [info     ] Agent executing                agent=analysis_agent query_preview='What is the SCADA polling behavior and what cyberattacks were simulated?'
+2026-03-29 17:34:52 [debug    ] Instructor structured call     agent=analysis_agent model=llama3.2
+2026-03-29 17:35:18 [debug    ] Instructor structured call complete agent=analysis_agent
+2026-03-29 17:35:18 [info     ] AnalysisAgent structured output findings_count=3 themes_count=3
+2026-03-29 17:35:18 [info     ] Agent completed                agent=analysis_agent confidence=0.7 duration_ms=26595.56 status=success
+2026-03-29 17:35:18 [info     ] Running agent                  agent=knowledge_agent
+2026-03-29 17:35:18 [info     ] Agent executing                agent=knowledge_agent query_preview='What is the SCADA polling behavior and what cyberattacks were simulated?'
+2026-03-29 17:35:44 [info     ] Agent completed                agent=knowledge_agent confidence=0.8 duration_ms=25427.87 status=success
+2026-03-29 17:35:44 [info     ] Running agent                  agent=reasoning_agent
+2026-03-29 17:35:44 [info     ] Agent executing                agent=reasoning_agent query_preview='What is the SCADA polling behavior and what cyberattacks were simulated?'
+2026-03-29 17:35:44 [debug    ] Instructor structured call     agent=reasoning_agent model=llama3.2
+2026-03-29 17:36:39 [debug    ] Instructor structured call complete agent=reasoning_agent
+2026-03-29 17:36:39 [info     ] ReasoningAgent structured output claims_count=3 gaps_count=2
+
+=== REASONING_RESULT_DUMP ===
+{
+  "claims": [
+    "SCADA polling is a process where Remote telemetry unit (RTU) obtains a message and waits for a reply, with controlled sampling frequency used to get effective measurements for state estimation.",
+    "The polling can occur at any particular time period, including seconds, minutes, hours, days, or years, depending on the asset and the risk it presents.",
+    "In the presence of cyberattacks, SCADA systems are vulnerable to false data injection (FDI), which corrupts the SCADA or PMU measurements, causing a degraded performance in static state estimation (SSE) and dynamic state estimation (DSE)."
+  ],
+  "logical_chain": "This vulnerability highlights the need for solutions against cyber-attacks, such as improved data-analytics techniques, combination of remote measured SCADA and timed vector measurements (TVMs) for dynamic state estimation, and robust communication technologies to maintain system reliability, stability, security, and economic operation.",
+  "gaps": [
+    "Measurement types",
+    "Data type missing from statement 'false data injection (FDI)' to confirm FDI impact on SCADA or PMU measurements."
+  ]
+}
+===============================
+
+2026-03-29 17:36:39 [info     ] Agent completed                agent=reasoning_agent confidence=0.5 duration_ms=55123.15 status=success
+2026-03-29 17:36:39 [info     ] Running agent                  agent=report_agent
+2026-03-29 17:36:39 [info     ] Agent executing                agent=report_agent query_preview='What is the SCADA polling behavior and what cyberattacks were simulated?'
+2026-03-29 17:37:01 [info     ] Agent completed                agent=report_agent confidence=0.8 duration_ms=22428.9 status=success
+2026-03-29 17:37:01 [info     ] Running agent                  agent=eval_agent
+2026-03-29 17:37:01 [info     ] Agent executing                agent=eval_agent query_preview='What is the SCADA polling behavior and what cyberattacks were simulated?'
+[EvalAgent] Grounding check: 0.95 overlap (18/19 nouns matched)
+[EvalAgent] KEPT  (ratio 0.95): SCADA polling is a process where Remote telemetry unit (RTU)
+[EvalAgent] Grounding check: 0.87 overlap (13/15 nouns matched)
+[EvalAgent] KEPT  (ratio 0.87): The polling can occur at any particular time period, includi
+[EvalAgent] Grounding check: 0.88 overlap (15/17 nouns matched)
+[EvalAgent] KEPT  (ratio 0.88): In the presence of cyberattacks, SCADA systems are vulnerabl
+[EvalAgent] Grounding check: 1.00 overlap (11/11 nouns matched)
+[EvalAgent] Grounding check: 0.87 overlap (13/15 nouns matched)
+[EvalAgent] Grounding check: 1.00 overlap (8/8 nouns matched)
+[EvalAgent] Computed confidence: 72/100
+2026-03-29 17:37:06 [info     ] Agent completed                agent=eval_agent confidence=0.72 duration_ms=4387.21 status=success
+2026-03-29 17:37:06 [info     ] Orchestrator pipeline completed agents_run=6 duration_ms=136333.8 status=completed
+2026-03-29 17:37:06 [info     ] Audit log created              action=query log_id=69c915eac4ce5945041099ff resource_id=69c91561c4ce5945041099fe resource_type=report user_id=test_user
+====== RESULT GENERATED ======
+
+--- FINAL REPORT CLAIMS (key_findings) ---
+- SCADA systems collect measurements of real and reactive power and voltage magnitudes every 2-5 seconds
+- The polling can occur at any particular time period, including seconds, minutes, hours, days, or years, depending on the asset and the risk it presents
+- Controlled sampling frequency is used to get effective measurements for state estimation
+
+--- CONFIDENCE SCORE ---
+72
+
+--- GAPS ARRAY ---
+- The specific types of cyberattacks simulated are not explicitly stated
+- More information on the impact of false data injection (FDI) on SCADA or PMU measurements is needed
+
+--- NUMBER OF EVIDENCE CHUNKS USED ---
+5
+
+--- AGENT TRACE ---
+{'agent': 'research_agent', 'status': 'success', 'confidence': 1.0, 'duration_ms': 2364.17, 'timestamp': '2026-03-29T12:04:52.266575'}
+{'agent': 'analysis_agent', 'status': 'success', 'confidence': 0.7, 'duration_ms': 26595.56, 'timestamp': '2026-03-29T12:05:18.862787'}
+{'agent': 'knowledge_agent', 'status': 'success', 'confidence': 0.8, 'duration_ms': 25427.87, 'timestamp': '2026-03-29T12:05:44.291383'}
+{'agent': 'reasoning_agent', 'status': 'success', 'confidence': 0.5, 'duration_ms': 55123.15, 'timestamp': '2026-03-29T12:06:39.417128'}
+{'agent': 'report_agent', 'status': 'success', 'confidence': 0.8, 'duration_ms': 22428.9, 'timestamp': '2026-03-29T12:07:01.846547'}
+{'agent': 'eval_agent', 'status': 'success', 'confidence': 0.72, 'duration_ms': 4387.21, 'timestamp': '2026-03-29T12:07:06.235525'}
+2026-03-29 17:37:06 [info     ] MongoDB disconnected

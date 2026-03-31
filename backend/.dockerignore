@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+data/chroma/
+evals/
+ragas_env/
+.pytest_cache/
+tests/
+*.log
+*.md

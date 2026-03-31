@@ -1,0 +1,10 @@
+[
+  {
+    "question": "What is SCADA polling behavior?",
+    "ground_truth": "SCADA polling is a process where Remote Telemetry Units obtain measurements and wait for replies. Polling can occur at configurable time intervals ranging from seconds to years depending on asset risk."
+  },
+  {
+    "question": "What cyberattacks were simulated in the paper?",
+    "ground_truth": "The paper simulates false data injection (FDI) attacks on loads and a transmission line trip caused by injecting overloading data to trigger breaker operation."
+  }
+]
