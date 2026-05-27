@@ -2,37 +2,44 @@
 
 A production-grade **Autonomous Research & Monitoring Agent** that continuously monitors heterogeneous information sources, extracts structured knowledge, and generates accurate, auditable intelligence reports.
 
+> Fully local — no closed-source LLMs. Runs on Ollama with open-source models.
+
 ## Architecture
 
 ```
 Frontend (HTML/CSS/JS + Nginx)
     ↓
-FastAPI Backend (REST API)
+FastAPI Backend (REST API + SSE Streaming)
     ↓
 Agent Orchestrator (LangGraph)
     ↓
-┌─────────────────────────────────────────────┐
-│ Research → Analysis → Knowledge → Reasoning │
-│                → Report → Eval              │
-└─────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────┐
+│ Research → Analysis → Knowledge → WebSearch → Reasoning      │
+│                     → Report → Eval                          │
+└──────────────────────────────────────────────────────────────┘
     ↓                    ↓                 ↓
-ChromaDB             MongoDB            OpenAI
-(vectors)           (metadata)           (LLM)
+ChromaDB             MongoDB            Ollama
+(vectors)           (metadata)      (llama3.2 + nomic-embed-text)
 ```
 
 ## Quick Start
 
 ### Prerequisites
 - Docker & Docker Compose
-- OpenAI API key
+- [Ollama](https://ollama.com/) installed and running
+- Tavily API key (free tier) — for web search
 
 ### Setup
 
 ```bash
+# Pull required models
+ollama pull llama3.2
+ollama pull nomic-embed-text
+
 # Clone and configure
 cd signalscope
 cp backend/.env.example backend/.env
-# Edit backend/.env — set OPENAI_API_KEY and JWT_SECRET_KEY
+# Edit backend/.env — set TAVILY_API_KEY and JWT_SECRET_KEY
 
 # Run with Docker
 docker compose up -d
@@ -70,26 +77,27 @@ python -m http.server 3000
 | POST | `/api/query` | Run intelligence query |
 | GET | `/api/reports/{id}` | Get report |
 | GET | `/api/reports` | List reports |
-| GET | `/api/events` | List events |
+| GET | `/api/events` | List events (SSE) |
 | GET | `/api/audit` | View audit log |
 | GET | `/health` | Health check |
 
 ## Multi-Agent Pipeline
 
-Six specialized agents execute in sequence:
+Seven specialized agents execute in sequence:
 
-1. **Research Agent** — Vector + tree retrieval
+1. **Research Agent** — Vector + tree retrieval from ChromaDB
 2. **Analysis Agent** — Evidence analysis, finds patterns
-3. **Knowledge Agent** — Synthesizes knowledge
-4. **Reasoning Agent** — Draws evidence-based conclusions
-5. **Report Agent** — Generates structured JSON reports
-6. **Eval Agent** — Hallucination detection, quality gating
+3. **Knowledge Agent** — Synthesizes knowledge graph
+4. **WebSearch Agent** — Live web retrieval via Tavily
+5. **Reasoning Agent** — Draws evidence-based conclusions
+6. **Report Agent** — Generates structured JSON reports
+7. **Eval Agent** — Hallucination detection, quality gating
 
 ## Evaluation System
 
 - **LLM-as-Judge** — Scores relevance, accuracy, coherence
-- **Hallucination Detection** — Verifies claims against evidence
-- **Retrieval Precision** — Measures chunk relevance
+- **Hallucination Detection** — Verifies claims against source evidence
+- **Retrieval Precision** — Measures chunk relevance (top-12 chunks, RRF k=60)
 - **Confidence Scoring** — Composite score with accept/reject gate
 
 ## Tech Stack
@@ -97,11 +105,16 @@ Six specialized agents execute in sequence:
 | Layer | Technology |
 |-------|-----------|
 | Frontend | HTML/CSS/JS, Nginx |
-| Backend | FastAPI, Python 3.12 |
-| AI/LLM | OpenAI (GPT-4o), LangChain |
+| Backend | FastAPI, Python 3.12, SSE Streaming |
+| LLM | Ollama — llama3.2 3B (Q4_K_M quantization) |
+| Embeddings | nomic-embed-text v2.0 (1024-dim) via Ollama |
+| Orchestration | LangGraph |
+| Structured Output | Instructor (Mode.JSON) |
 | Vector DB | ChromaDB |
 | Database | MongoDB (Motor async) |
 | Queue | Redis + Celery |
+| Web Search | Tavily API |
+| Observability | Langfuse (self-hosted) |
 | Deployment | Docker Compose |
 
 ## Running Tests
